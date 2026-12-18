@@ -1,7 +1,7 @@
 {
   "version": "2.6.2",
   "summary": {
-    "title": "NusaMart | DFD Level 1 & Level 2 | STRIDE",
+    "title": "New Threat Model",
     "owner": "Evaluasi Studi Kasus NusaMart",
     "description": "Berdasarkan Dokumen 2 studi kasus fiktif NusaMart. Fakta kasus dipisahkan dari inferensi proses logis. Kondisi belum diverifikasi bukan temuan kerentanan. Level 2 mendekomposisi proses 3.0 Checkout dan Pembayaran. Model diagram-only: no threats.",
     "id": "05f9c248-1dc9-4db4-a2d8-db0e1d5f065f"
