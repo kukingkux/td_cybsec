@@ -2273,6 +2273,18 @@
           },
           {
             "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
             "width": 200,
             "height": 100,
             "zIndex": 10,
@@ -2293,14 +2305,7 @@
               "trustBoundaryIds": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "F-09 katalog / admin"
-                  }
-                },
-                "position": 0.5
-              }
+              "F-09 katalog / admin"
             ],
             "id": "ad71d4cd-f903-4559-b114-16c8157d5662",
             "source": {
@@ -2311,7 +2316,7 @@
             },
             "vertices": [
               {
-                "x": 900,
+                "x": 930,
                 "y": 349
               }
             ]
@@ -3278,7 +3283,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "",
+              "name": "Trust Boundary | TB1: Public -> App",
               "description": "Trust boundary: TB1 | Browser/Public Internet ke Application Zone",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -3286,13 +3291,7 @@
               "containedElements": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Trust Boundary"
-                  }
-                }
-              }
+              "Trust Boundary | TB1: Public -> App"
             ],
             "id": "9fa18e63-d2b7-446b-9e1e-d97666b99cc7",
             "source": {
@@ -3313,7 +3312,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "",
+              "name": "Trust Boundary | TB2: App -> Private Data",
               "description": "Trust boundary: TB2 | Application ke Private Data Zone",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -3321,13 +3320,7 @@
               "containedElements": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Trust Boundary"
-                  }
-                }
-              }
+              "Trust Boundary | TB2: App -> Private Data"
             ],
             "id": "f7e14955-d679-43f6-8cdf-5c10351474ad",
             "source": {
@@ -3348,7 +3341,7 @@
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "",
+              "name": "Trust Boundary | TB3: Nusamart -> Eksternal",
               "description": "Trust boundary: TB3 | Infrastruktur NusaMart ke layanan eksternal",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -3356,13 +3349,7 @@
               "containedElements": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Trust Boundary"
-                  }
-                }
-              }
+              "Trust Boundary | TB3: Nusamart -> Eksternal"
             ],
             "id": "e72facd3-b4b2-48e5-a670-7afa6355d45f",
             "source": {
@@ -3374,6 +3361,252 @@
               "y": 1090
             },
             "vertices": []
+          },
+          {
+            "position": {
+              "x": 660,
+              "y": 700
+            },
+            "size": {
+              "width": 195,
+              "height": 85
+            },
+            "attrs": {
+              "text": {
+                "text": "D3 Log Internal & Monitoring"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "e1299296-e069-448a-972c-fcebe0ad94d9"
+                },
+                {
+                  "group": "right",
+                  "id": "a6b5e0d2-f54f-41a6-aaca-aed045d9f058"
+                },
+                {
+                  "group": "bottom",
+                  "id": "d24e22ad-baba-4b86-89ad-baeb845068bb"
+                },
+                {
+                  "group": "left",
+                  "id": "6f3db76e-6ece-4550-a39e-07b353d29e47"
+                }
+              ]
+            },
+            "id": "faf62b53-0a05-428f-a570-3725f676372b",
+            "data": {
+              "name": "D3 Log Internal & Monitoring",
+              "description": "14-day retention: failed logins, server errors, order status changes - SEC-11/12/13",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": false,
+              "isEncrypted": false,
+              "isSigned": false
+            },
+            "zIndex": 11
+          },
+          {
+            "position": {
+              "x": 660,
+              "y": 817
+            },
+            "size": {
+              "width": 195,
+              "height": 85
+            },
+            "attrs": {
+              "text": {
+                "text": "D4 Backup Database"
+              },
+              "topLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              },
+              "bottomLine": {
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "store",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "e1299296-e069-448a-972c-fcebe0ad94d9"
+                },
+                {
+                  "group": "right",
+                  "id": "a6b5e0d2-f54f-41a6-aaca-aed045d9f058"
+                },
+                {
+                  "group": "bottom",
+                  "id": "d24e22ad-baba-4b86-89ad-baeb845068bb"
+                },
+                {
+                  "group": "left",
+                  "id": "6f3db76e-6ece-4550-a39e-07b353d29e47"
+                }
+              ]
+            },
+            "id": "89e49c73-98d8-4f2e-812c-f916315a23ea",
+            "data": {
+              "name": "D4 Backup Database",
+              "description": "nightly backup from D1 to a logically separate cloud service - SEC-15/16",
+              "type": "tm.Store",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "threats": [],
+              "hasOpenThreats": false,
+              "isALog": false,
+              "storesCredentials": false,
+              "isEncrypted": false,
+              "isSigned": false
+            },
+            "zIndex": 12
           }
         ]
       },
