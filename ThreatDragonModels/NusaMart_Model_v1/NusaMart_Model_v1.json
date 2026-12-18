@@ -3363,6 +3363,58 @@
             "vertices": []
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Tampilan admin & laporan",
+              "description": "Tampilan kelola akun staf, konfigurasi, laporan, katalog, dan status order.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Tampilan admin & laporan"
+            ],
+            "id": "755953b2-43d0-4cda-945f-9a4256ebdc4e",
+            "source": {
+              "x": 390,
+              "y": 530
+            },
+            "target": {
+              "cell": "42115e49-1b75-59b1-b8d8-8ed1b0e5a2c2",
+              "port": "9fb7ac9d-8bed-4ae7-b0af-248a6b0d2691"
+            },
+            "vertices": [
+              {
+                "x": 370,
+                "y": 570
+              }
+            ]
+          },
+          {
             "position": {
               "x": 660,
               "y": 700
@@ -3386,6 +3438,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -3482,8 +3535,7 @@
               "storesCredentials": false,
               "isEncrypted": false,
               "isSigned": false
-            },
-            "zIndex": 11
+            }
           },
           {
             "position": {
@@ -3509,6 +3561,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 12,
             "ports": {
               "groups": {
                 "top": {
@@ -3605,8 +3658,111 @@
               "storesCredentials": false,
               "isEncrypted": false,
               "isSigned": false
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
             },
-            "zIndex": 12
+            "width": 200,
+            "height": 100,
+            "zIndex": 14,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Tampilan operasional",
+              "description": "Tampilan katalog, stok, order dibayar, dan status pengiriman/resi.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Tampilan operasional"
+            ],
+            "id": "c1359953-9cf7-48c1-8413-6070ae45b62b",
+            "source": {
+              "x": 390,
+              "y": 470
+            },
+            "target": {
+              "cell": "8fc500f7-63c5-5857-83dd-7dcc23fcfad4",
+              "port": "c5a46173-2620-4ab0-855c-228f1a683832"
+            },
+            "vertices": [
+              {
+                "x": 340,
+                "y": 430
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 15,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS response admin",
+              "description": "Response API katalog, order, pengiriman, akun staf, laporan, dan konfigurasi via HTTPS.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": true,
+              "isPublicNetwork": true,
+              "protocol": "HTTPS",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS response admin"
+            ],
+            "id": "3729e058-28fa-4c67-a3f7-0da814b4c4ec",
+            "source": {
+              "x": 680,
+              "y": 390
+            },
+            "target": {
+              "x": 450,
+              "y": 500
+            },
+            "vertices": [
+              {
+                "x": 600,
+                "y": 500
+              }
+            ]
           }
         ]
       },
