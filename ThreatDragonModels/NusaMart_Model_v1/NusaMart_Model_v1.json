@@ -3415,9 +3415,152 @@
             ]
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Backup malam otomatis",
+              "description": "Backup otomatis database setiap malam ke cloud terpisah secara logis (SEC-15, SEC-16). Enkripsi, akses backup, dan jadwal uji restore belum terverifikasi; RTO/RPO belum formal (SEC-17, SEC-18).",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Backup malam otomatis"
+            ],
+            "id": "af34a976-d922-49d7-aef8-fff0dffd9e3d",
+            "source": {
+              "x": 1510,
+              "y": 210
+            },
+            "target": {
+              "cell": "89e49c73-98d8-4f2e-812c-f916315a23ea",
+              "port": "6f3db76e-6ece-4550-a39e-07b353d29e47"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Log status order / error",
+              "description": "Pencatatan perubahan status order dan error server pada checkout/webhook (SEC-11).",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Log status order / error"
+            ],
+            "id": "918e19e1-7cbb-41b8-a66f-16434fd914a2",
+            "source": {
+              "cell": "f455c0ec-1893-5a3a-9245-721c41dd1527"
+            },
+            "target": {
+              "cell": "faf62b53-0a05-428f-a570-3725f676372b",
+              "port": "e1299296-e069-448a-972c-fcebe0ad94d9"
+            },
+            "vertices": [
+              {
+                "x": 770,
+                "y": 730
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Log status / error",
+              "description": "Pencatatan perubahan status order/pengiriman dan error server (SEC-11).",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Log status / error"
+            ],
+            "id": "e08cb7e5-c8ed-46c8-a520-ccbe4a8c2adf",
+            "source": {
+              "x": 1020,
+              "y": 890
+            },
+            "target": {
+              "cell": "faf62b53-0a05-428f-a570-3725f676372b",
+              "port": "a6b5e0d2-f54f-41a6-aaca-aed045d9f058"
+            }
+          },
+          {
             "position": {
-              "x": 660,
-              "y": 700
+              "x": 610,
+              "y": 960
             },
             "size": {
               "width": 195,
@@ -3539,8 +3682,8 @@
           },
           {
             "position": {
-              "x": 660,
-              "y": 817
+              "x": 1685,
+              "y": 266.5
             },
             "size": {
               "width": 195,
@@ -3763,6 +3906,182 @@
                 "y": 500
               }
             ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 16,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Status / resi pengiriman",
+              "description": "Response hasil pemrosesan pengiriman dan nomor resi untuk dashboard staf/admin.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Status / resi pengiriman"
+            ],
+            "id": "303b4104-399a-4d9d-ac57-cbe39cabee81",
+            "source": {
+              "x": 1010,
+              "y": 860
+            },
+            "target": {
+              "cell": "35d3baff-e996-58e6-b5cf-83791d0e9dae",
+              "port": "59778650-6f88-4a66-94a4-e69d98d836f2"
+            },
+            "vertices": [
+              {
+                "x": 900,
+                "y": 750
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 17,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Log login gagal",
+              "description": "Pencatatan login gagal (SEC-11); retensi 14 hari (SEC-12). Integritas log belum diverifikasi.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Log login gagal"
+            ],
+            "id": "eb868500-0ba1-4f6f-938c-1c23524d77fc",
+            "source": {
+              "x": 1000,
+              "y": 200
+            },
+            "target": {
+              "x": 650,
+              "y": 960
+            },
+            "vertices": [
+              {
+                "x": 710,
+                "y": 520
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 18,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Log error server",
+              "description": "Pencatatan error server pada katalog/admin (SEC-11). Audit trail perubahan harga/stok/akun belum dikonfirmasi.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Log error server"
+            ],
+            "id": "ad8c91c6-f5f9-483d-8103-2e4b778bf456",
+            "source": {
+              "cell": "1cd1e83d-9aa8-56cc-acd5-cba561c82063",
+              "port": "6c5d7eaa-f3c4-4c2c-a941-777569875224"
+            },
+            "target": {
+              "x": 760,
+              "y": 960
+            },
+            "vertices": [
+              {
+                "x": 940,
+                "y": 750
+              }
+            ],
+            "tools": {
+              "items": [
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead",
+                "boundary",
+                "button-remove",
+                "vertices",
+                "source-arrowhead",
+                "target-arrowhead"
+              ],
+              "name": null
+            }
           }
         ]
       },
