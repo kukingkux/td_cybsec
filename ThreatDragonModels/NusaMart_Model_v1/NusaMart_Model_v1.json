@@ -7356,8 +7356,8 @@
           },
           {
             "position": {
-              "x": 949.9999999999977,
-              "y": -1429.9999999999995
+              "x": 1209.9999999999977,
+              "y": -1435
             },
             "size": {
               "width": 400,
@@ -7370,15 +7370,18 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "aa978acc-6679-40c2-952b-5a85dc9f7418",
             "zIndex": -1,
+            "id": "aa978acc-6679-40c2-952b-5a85dc9f7418",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "TB2 | Backend API -> Private PostgreSQL",
               "description": "Zona data privat (SEC-07): tidak dapat diakses langsung dari internet. Berisi tiga tampilan logis dari satu database PostgreSQL D1 fisik.",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
-              "crossingFlows": [],
+              "crossingFlows": [
+                "7dd0d0b1-3205-4ef3-b117-e90716fac705",
+                "35a86298-b7b8-4058-8649-55ad19a630e4"
+              ],
               "containedElements": [
                 "bba00227-8952-44d9-be13-06c28dadb432",
                 "ddb51d4a-106d-4135-b80c-d990a54fc593",
@@ -7388,8 +7391,8 @@
           },
           {
             "position": {
-              "x": 1433.9999999999982,
-              "y": -1430
+              "x": 1713.9999999999982,
+              "y": -1440
             },
             "size": {
               "width": 430,
@@ -7402,8 +7405,8 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "e2869ea6-d8d6-4ccb-8687-70fa774b78fe",
             "zIndex": -1,
+            "id": "e2869ea6-d8d6-4ccb-8687-70fa774b78fe",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "TB3 | Backend API\n-> Cloud Object Storage",
@@ -7437,6 +7440,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 0,
             "ports": {
               "groups": {
                 "top": {
@@ -7520,7 +7524,6 @@
               ]
             },
             "id": "e4799983-3c67-410c-80c2-c54a71b8c5b7",
-            "zIndex": 0,
             "data": {
               "type": "tm.Actor",
               "name": "Pengunjung/\nPelanggan\n(Browser)",
@@ -7554,6 +7557,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 1,
             "ports": {
               "groups": {
                 "top": {
@@ -7637,7 +7641,6 @@
               ]
             },
             "id": "d5e47fce-2cf9-479b-b390-a932133f2623",
-            "zIndex": 1,
             "data": {
               "type": "tm.Actor",
               "name": "Staf\nOperasional \n(Browser)",
@@ -7671,6 +7674,7 @@
             },
             "visible": true,
             "shape": "actor",
+            "zIndex": 2,
             "ports": {
               "groups": {
                 "top": {
@@ -7754,7 +7758,6 @@
               ]
             },
             "id": "8a9b7155-8192-4795-bac6-5d288f879a89",
-            "zIndex": 2,
             "data": {
               "type": "tm.Actor",
               "name": "Administrator\n(Browser)",
@@ -7769,12 +7772,12 @@
           },
           {
             "position": {
-              "x": 640,
-              "y": -1410
+              "x": 600,
+              "y": -1219
             },
             "size": {
-              "width": 80,
-              "height": 80
+              "width": 100,
+              "height": 100
             },
             "attrs": {
               "text": {
@@ -7788,6 +7791,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 3,
             "ports": {
               "groups": {
                 "top": {
@@ -7871,7 +7875,6 @@
               ]
             },
             "id": "1d6163be-82ba-497b-ba89-b2d452d7e87d",
-            "zIndex": 3,
             "data": {
               "type": "tm.Process",
               "name": "Nginx\n(HTTPS\ningress)",
@@ -7889,16 +7892,16 @@
           },
           {
             "position": {
-              "x": 650,
-              "y": -1280
+              "x": 792,
+              "y": -1429.9999999999995
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 110,
+              "height": 100
             },
             "attrs": {
               "text": {
-                "text": "2.3 Kelola Produk,\nHarga & Stok"
+                "text": "2.3 Kelola\nProduk,\nHarga & Stok"
               },
               "body": {
                 "stroke": "#333333",
@@ -7908,6 +7911,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 4,
             "ports": {
               "groups": {
                 "top": {
@@ -7991,10 +7995,9 @@
               ]
             },
             "id": "a7b4e200-ae07-4d35-a41f-69d4411d289a",
-            "zIndex": 4,
             "data": {
               "type": "tm.Process",
-              "name": "2.3 Kelola Produk,\nHarga & Stok",
+              "name": "2.3 Kelola\nProduk,\nHarga & Stok",
               "description": "Subproses logis: tambah/ubah/hapus produk, harga, dan stok. Kontrol perubahan harga/stok dan hak akses rinci belum terverifikasi/formal (Bag. 3, 8.1).",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -8009,12 +8012,12 @@
           },
           {
             "position": {
-              "x": 650,
-              "y": -1173
+              "x": 837,
+              "y": -1219
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 100,
+              "height": 100
             },
             "attrs": {
               "text": {
@@ -8028,6 +8031,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 5,
             "ports": {
               "groups": {
                 "top": {
@@ -8111,7 +8115,6 @@
               ]
             },
             "id": "f9a3a99c-c28a-49eb-889b-1e5b51375ada",
-            "zIndex": 5,
             "data": {
               "type": "tm.Process",
               "name": "2.2 Baca\nKatalog\nPublik",
@@ -8129,12 +8132,12 @@
           },
           {
             "position": {
-              "x": 650,
-              "y": -1080
+              "x": 890,
+              "y": -1319
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 100,
+              "height": 100
             },
             "attrs": {
               "text": {
@@ -8148,6 +8151,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 6,
             "ports": {
               "groups": {
                 "top": {
@@ -8231,7 +8235,6 @@
               ]
             },
             "id": "51ddd471-4ed9-4ca1-aa06-fad8cd0eedca",
-            "zIndex": 6,
             "data": {
               "type": "tm.Process",
               "name": "2.1 Verifikasi\nSesi & Role \n(RBAC)",
@@ -8249,8 +8252,8 @@
           },
           {
             "position": {
-              "x": 797,
-              "y": -1159
+              "x": 1060,
+              "y": -970
             },
             "size": {
               "width": 120,
@@ -8271,6 +8274,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 7,
             "ports": {
               "groups": {
                 "top": {
@@ -8354,7 +8358,6 @@
               ]
             },
             "id": "539089ce-3086-45c1-ad6a-674992073027",
-            "zIndex": 7,
             "data": {
               "type": "tm.Store",
               "name": "D3 Log Internal & Monitoring",
@@ -8373,16 +8376,16 @@
           },
           {
             "position": {
-              "x": 758,
-              "y": -1020
+              "x": 777,
+              "y": -1070
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 100,
+              "height": 100
             },
             "attrs": {
               "text": {
-                "text": "2.5 Kelola Akun Staf, Laporan & Konfigurasi"
+                "text": "2.5 Kelola\nAkun Staf,\nLaporan &\nKonfigurasi"
               },
               "body": {
                 "stroke": "#333333",
@@ -8392,6 +8395,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 8,
             "ports": {
               "groups": {
                 "top": {
@@ -8475,10 +8479,9 @@
               ]
             },
             "id": "cedf598c-9bb7-4a5f-8118-33551503c74f",
-            "zIndex": 8,
             "data": {
               "type": "tm.Process",
-              "name": "2.5 Kelola Akun Staf, Laporan & Konfigurasi",
+              "name": "2.5 Kelola\nAkun Staf,\nLaporan &\nKonfigurasi",
               "description": "Subproses logis: pengelolaan akun staf/role, konfigurasi sistem, laporan, serta konteks fungsi sensitif (status bayar/refund). Review akses berkala belum formal (SEC-06; Peristiwa C).",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -8493,16 +8496,16 @@
           },
           {
             "position": {
-              "x": 605,
-              "y": -960
+              "x": 792,
+              "y": -890
             },
             "size": {
-              "width": 60,
-              "height": 60
+              "width": 110,
+              "height": 100
             },
             "attrs": {
               "text": {
-                "text": "2.4 Kelola Media Produk"
+                "text": "2.4 Kelola\nMedia Produk"
               },
               "body": {
                 "stroke": "#333333",
@@ -8512,6 +8515,7 @@
             },
             "visible": true,
             "shape": "process",
+            "zIndex": 9,
             "ports": {
               "groups": {
                 "top": {
@@ -8595,10 +8599,9 @@
               ]
             },
             "id": "03c1f1d5-ebea-4715-a3b7-ce8ec6ab74f2",
-            "zIndex": 9,
             "data": {
               "type": "tm.Process",
-              "name": "2.4 Kelola Media Produk",
+              "name": "2.4 Kelola\nMedia Produk",
               "description": "Subproses logis: unggah, baca, dan hapus foto/media produk ke object storage (F-10). Validasi file belum diverifikasi.",
               "outOfScope": false,
               "isTrustBoundary": false,
@@ -8613,8 +8616,8 @@
           },
           {
             "position": {
-              "x": 1040,
-              "y": -1270
+              "x": 1349.9999999999977,
+              "y": -1280
             },
             "size": {
               "width": 120,
@@ -8635,6 +8638,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 10,
             "ports": {
               "groups": {
                 "top": {
@@ -8718,7 +8722,6 @@
               ]
             },
             "id": "bba00227-8952-44d9-be13-06c28dadb432",
-            "zIndex": 10,
             "data": {
               "type": "tm.Store",
               "name": "D1 PostgreSQL:\nProduk/Harga/Stok",
@@ -8736,9 +8739,214 @@
             }
           },
           {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "GET katalog publik",
+              "description": "Permintaan daftar/detail produk tanpa login.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "GET katalog publik"
+            ],
+            "id": "30b7e1d3-9061-496f-b12d-34bf6c55c844",
+            "source": {
+              "cell": "e4799983-3c67-410c-80c2-c54a71b8c5b7",
+              "port": "9fa153ec-6c7f-44c6-8698-f6b459c92710"
+            },
+            "target": {
+              "cell": "1d6163be-82ba-497b-ba89-b2d452d7e87d",
+              "port": "7d7b8d00-a9fa-4f4b-bda7-1d96cc50938f"
+            },
+            "vertices": []
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Baca katalog",
+              "description": "Permintaan katalog publik diteruskan ke backend.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Baca katalog"
+            ],
+            "id": "00fdb2f3-a659-4d00-98ea-b7b12b9a93df",
+            "source": {
+              "cell": "1d6163be-82ba-497b-ba89-b2d452d7e87d",
+              "port": "be51a49b-5263-401e-9b80-e36bfbe54f9f"
+            },
+            "target": {
+              "cell": "f9a3a99c-c28a-49eb-889b-1e5b51375ada",
+              "port": "86fed4c6-b833-4ca0-ba4f-ba4ffa5fc52e"
+            },
+            "vertices": [
+              {
+                "x": 770,
+                "y": -1130
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Data katalog",
+              "description": "Hasil query katalog publik.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "aa978acc-6679-40c2-952b-5a85dc9f7418"
+              ]
+            },
+            "labels": [
+              "Data katalog"
+            ],
+            "id": "7dd0d0b1-3205-4ef3-b117-e90716fac705",
+            "source": {
+              "cell": "bba00227-8952-44d9-be13-06c28dadb432",
+              "port": "6f507067-a96f-4c8f-9761-6bb16241a019"
+            },
+            "target": {
+              "cell": "f9a3a99c-c28a-49eb-889b-1e5b51375ada",
+              "port": "be51a49b-5263-401e-9b80-e36bfbe54f9f"
+            },
+            "vertices": [
+              {
+                "x": 1150,
+                "y": -1169
+              }
+            ]
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "Response katalog",
+              "description": "Payload katalog publik ke reverse proxy.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "Response katalog"
+            ],
+            "id": "c66f16a0-6460-44ae-bd8c-057fcc751bad",
+            "source": {
+              "x": 850,
+              "y": -1200
+            },
+            "target": {
+              "cell": "1d6163be-82ba-497b-ba89-b2d452d7e87d",
+              "port": "be51a49b-5263-401e-9b80-e36bfbe54f9f"
+            },
+            "vertices": [
+              {
+                "x": 760,
+                "y": -1220
+              }
+            ]
+          },
+          {
             "position": {
-              "x": 1020,
-              "y": -1190
+              "x": 1349.9999999999977,
+              "y": -1140
             },
             "size": {
               "width": 120,
@@ -8759,6 +8967,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 11,
             "ports": {
               "groups": {
                 "top": {
@@ -8842,7 +9051,6 @@
               ]
             },
             "id": "ddb51d4a-106d-4135-b80c-d990a54fc593",
-            "zIndex": 11,
             "data": {
               "type": "tm.Store",
               "name": "D1 PostgreSQL:\nAkun & Role",
@@ -8861,8 +9069,8 @@
           },
           {
             "position": {
-              "x": 1020,
-              "y": -1113
+              "x": 1349.9999999999977,
+              "y": -999
             },
             "size": {
               "width": 120,
@@ -8883,6 +9091,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 12,
             "ports": {
               "groups": {
                 "top": {
@@ -8966,7 +9175,6 @@
               ]
             },
             "id": "63fa8e6d-d517-4544-93b5-d6481b2d80c1",
-            "zIndex": 12,
             "data": {
               "type": "tm.Store",
               "name": "D1 PostgreSQL: \nOrder & Pembayaran",
@@ -8985,8 +9193,8 @@
           },
           {
             "position": {
-              "x": 1589,
-              "y": -1190
+              "x": 1848.9999999999982,
+              "y": -1140
             },
             "size": {
               "width": 120,
@@ -9007,6 +9215,7 @@
             },
             "visible": true,
             "shape": "store",
+            "zIndex": 13,
             "ports": {
               "groups": {
                 "top": {
@@ -9090,7 +9299,6 @@
               ]
             },
             "id": "b07e5799-0ab3-4acf-a43c-8d73c880fa39",
-            "zIndex": 13,
             "data": {
               "type": "tm.Store",
               "name": "D2 Cloud Object Storage",
@@ -9105,6 +9313,100 @@
               "storesCredentials": false,
               "storesInventory": false,
               "threats": []
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 14,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "SELECT katalog publik",
+              "description": "Baca produk, harga, stok, kategori, dan URL media.",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": [
+                "aa978acc-6679-40c2-952b-5a85dc9f7418"
+              ]
+            },
+            "labels": [
+              "SELECT katalog publik"
+            ],
+            "id": "35a86298-b7b8-4058-8649-55ad19a630e4",
+            "source": {
+              "cell": "f9a3a99c-c28a-49eb-889b-1e5b51375ada",
+              "port": "be51a49b-5263-401e-9b80-e36bfbe54f9f"
+            },
+            "target": {
+              "cell": "bba00227-8952-44d9-be13-06c28dadb432",
+              "port": "6f507067-a96f-4c8f-9761-6bb16241a019"
+            }
+          },
+          {
+            "shape": "flow",
+            "attrs": {
+              "line": {
+                "stroke": "#333333",
+                "targetMarker": {
+                  "name": "block"
+                },
+                "sourceMarker": {
+                  "name": ""
+                },
+                "strokeDasharray": null
+              }
+            },
+            "width": 200,
+            "height": 100,
+            "zIndex": 15,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Flow",
+              "name": "HTTPS respons katalog",
+              "description": "Tampilan katalog (pengambilan langsung gambar dari D2 oleh browser belum diverifikasi).",
+              "outOfScope": false,
+              "isTrustBoundary": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "isBidirectional": false,
+              "isEncrypted": false,
+              "isPublicNetwork": false,
+              "protocol": "",
+              "threats": [],
+              "trustBoundaryIds": []
+            },
+            "labels": [
+              "HTTPS respons katalog"
+            ],
+            "id": "767e02f1-888d-40b9-993c-f59241ead0ed",
+            "source": {
+              "x": 620,
+              "y": -1200
+            },
+            "target": {
+              "cell": "e4799983-3c67-410c-80c2-c54a71b8c5b7",
+              "port": "9fa153ec-6c7f-44c6-8698-f6b459c92710"
             }
           }
         ]
