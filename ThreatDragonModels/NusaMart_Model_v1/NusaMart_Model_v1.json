@@ -4096,6 +4096,50 @@
         "cells": [
           {
             "position": {
+              "x": 892.5,
+              "y": 336
+            },
+            "size": {
+              "width": 280,
+              "height": 660
+            },
+            "attrs": {
+              "label": {
+                "text": "Trust Boundary | TB-2"
+              }
+            },
+            "visible": true,
+            "shape": "trust-boundary-box",
+            "id": "5250974f-abed-4133-927c-5d2744928746",
+            "zIndex": -1,
+            "data": {
+              "type": "tm.BoundaryBox",
+              "name": "Trust Boundary | TB-2",
+              "description": "",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [
+                "72dcec2a-d5cc-4b0f-9ba3-8c5d97eebc6e",
+                "98b6aaa6-d0e0-4367-a71a-ad5eb0b65cfe",
+                "a61aed4e-4dd7-48ea-8ed0-7ba89f2bd179",
+                "6105cef9-5025-4984-a077-7f856a7fa040",
+                "e08a8b3a-8e28-4bed-9e86-c921e0d02e82",
+                "1ae34359-36d2-489e-b278-115072eee983",
+                "ede195fa-ff6b-495c-8cc5-d1823d6377d8",
+                "bcb0957a-cf72-4ff4-9a4e-0827c33d80a9",
+                "821890be-1ac6-4b2a-b09e-031319ae1605",
+                "954ed699-d93a-451d-89bd-749eda87fbba",
+                "fc212b09-bc46-47c3-9a7d-d7682e2c110c"
+              ],
+              "containedElements": [
+                "6e74231c-cc95-5ca3-b9a7-517dc737c706",
+                "165baa75-3fa9-51ea-ab2e-7689cacc30d4",
+                "6f7a5236-37f6-5727-962a-15aa9af5d970"
+              ]
+            }
+          },
+          {
+            "position": {
               "x": 45,
               "y": 180
             },
@@ -5362,8 +5406,8 @@
           },
           {
             "position": {
-              "x": 590,
-              "y": 370
+              "x": 907.5,
+              "y": 887
             },
             "size": {
               "width": 240,
@@ -5593,8 +5637,8 @@
           },
           {
             "position": {
-              "x": 260,
-              "y": 930
+              "x": 1830,
+              "y": 980
             },
             "size": {
               "width": 195,
@@ -5917,7 +5961,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -5935,7 +5981,13 @@
             },
             "target": {
               "cell": "6f7a5236-37f6-5727-962a-15aa9af5d970"
-            }
+            },
+            "vertices": [
+              {
+                "x": 790,
+                "y": 840
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -5956,7 +6008,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -5976,6 +6030,10 @@
               "cell": "0446113b-08d2-53c5-8f92-e60e54ce52d1"
             },
             "vertices": [
+              {
+                "x": 670,
+                "y": 590
+              },
               {
                 "x": 590,
                 "y": 260
@@ -6040,7 +6098,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -6079,7 +6139,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -6163,7 +6225,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -6208,7 +6272,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -6640,7 +6706,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -6679,7 +6747,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -6718,7 +6788,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -6814,7 +6886,13 @@
             },
             "target": {
               "cell": "e75eddc3-d8b3-524d-beb2-72557b389c1f"
-            }
+            },
+            "vertices": [
+              {
+                "x": 840,
+                "y": 1017
+              }
+            ]
           },
           {
             "shape": "flow",
@@ -7048,7 +7126,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -7093,7 +7173,9 @@
               "isPublicNetwork": false,
               "protocol": "",
               "threats": [],
-              "trustBoundaryIds": []
+              "trustBoundaryIds": [
+                "5250974f-abed-4133-927c-5d2744928746"
+              ]
             },
             "labels": [
               {
@@ -7208,41 +7290,6 @@
             "data": {
               "type": "tm.Boundary",
               "name": "",
-              "description": "Trust boundary: TB2 | Internal API -> Private PostgreSQL",
-              "isTrustBoundary": true,
-              "hasOpenThreats": false,
-              "crossingFlows": [],
-              "containedElements": []
-            },
-            "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Trust Boundary"
-                  }
-                }
-              }
-            ],
-            "id": "ed0c48c9-893b-4272-b494-317d535fc9e5",
-            "source": {
-              "x": 850,
-              "y": 330
-            },
-            "target": {
-              "x": 850,
-              "y": 1070
-            },
-            "vertices": []
-          },
-          {
-            "shape": "trust-boundary-curve",
-            "width": 200,
-            "height": 100,
-            "zIndex": 10,
-            "connector": "smooth",
-            "data": {
-              "type": "tm.Boundary",
-              "name": "",
               "description": "Trust boundary: TB3 | Application -> Provider Eksternal",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
@@ -7268,6 +7315,50 @@
               "y": 1140
             },
             "vertices": []
+          },
+          {
+            "shape": "trust-boundary-curve",
+            "width": 200,
+            "height": 100,
+            "zIndex": 10,
+            "connector": "smooth",
+            "data": {
+              "type": "tm.Boundary",
+              "name": "",
+              "description": "Trust boundary: TB2 | Internal API -> Private PostgreSQL",
+              "isTrustBoundary": true,
+              "hasOpenThreats": false,
+              "crossingFlows": [],
+              "containedElements": []
+            },
+            "labels": [
+              {
+                "attrs": {
+                  "label": {
+                    "text": "Trust Boundary"
+                  }
+                }
+              }
+            ],
+            "id": "ed0c48c9-893b-4272-b494-317d535fc9e5",
+            "source": {
+              "x": 500,
+              "y": 940
+            },
+            "target": {
+              "x": 570,
+              "y": 1130
+            },
+            "vertices": [
+              {
+                "x": 530,
+                "y": 1020
+              },
+              {
+                "x": 550,
+                "y": 1060
+              }
+            ]
           }
         ]
       }
