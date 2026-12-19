@@ -4110,12 +4110,12 @@
             },
             "visible": true,
             "shape": "trust-boundary-box",
-            "id": "5250974f-abed-4133-927c-5d2744928746",
             "zIndex": -1,
+            "id": "5250974f-abed-4133-927c-5d2744928746",
             "data": {
               "type": "tm.BoundaryBox",
               "name": "Trust Boundary | TB-2",
-              "description": "",
+              "description": "Trust boundary: TB2 | Internal API -> Private PostgreSQL",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [
@@ -7315,55 +7315,400 @@
               "y": 1140
             },
             "vertices": []
-          },
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "DFD Level 2 - Katalog & Admin (Proses 2.0)",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": [
           {
             "shape": "trust-boundary-curve",
             "width": 200,
             "height": 100,
-            "zIndex": 10,
+            "zIndex": -1,
             "connector": "smooth",
             "data": {
               "type": "tm.Boundary",
-              "name": "",
-              "description": "Trust boundary: TB2 | Internal API -> Private PostgreSQL",
+              "name": "TB1 | Public Internet -> Nginx",
+              "description": "Batas jaringan publik (browser) menuju zona aplikasi.",
               "isTrustBoundary": true,
               "hasOpenThreats": false,
               "crossingFlows": [],
               "containedElements": []
             },
             "labels": [
-              {
-                "attrs": {
-                  "label": {
-                    "text": "Trust Boundary"
-                  }
-                }
-              }
+              "TB1 | Public Internet -> Nginx"
             ],
-            "id": "ed0c48c9-893b-4272-b494-317d535fc9e5",
+            "id": "4e2418a0-2a78-4968-bfe2-82ed49f62bd0",
             "source": {
-              "x": 500,
-              "y": 940
+              "x": 530,
+              "y": -1460
             },
             "target": {
-              "x": 570,
-              "y": 1130
+              "x": 530,
+              "y": -890
+            }
+          },
+          {
+            "position": {
+              "x": 240,
+              "y": -1340
             },
-            "vertices": [
-              {
-                "x": 530,
-                "y": 1020
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Pengunjung/\nPelanggan\n(Browser)"
               },
-              {
-                "x": 550,
-                "y": 1060
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
               }
-            ]
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "57dcd906-8e22-4ff2-8294-39742c10b090"
+                },
+                {
+                  "group": "right",
+                  "id": "9fa153ec-6c7f-44c6-8698-f6b459c92710"
+                },
+                {
+                  "group": "bottom",
+                  "id": "4db9679c-b732-4661-8813-8cdf069273be"
+                },
+                {
+                  "group": "left",
+                  "id": "12a658e4-b2f5-4199-af4d-977060a5df59"
+                }
+              ]
+            },
+            "id": "e4799983-3c67-410c-80c2-c54a71b8c5b7",
+            "zIndex": 0,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Pengunjung/\nPelanggan\n(Browser)",
+              "description": "Membaca katalog publik tanpa login (pelanggan juga memakai sesi login dari proses 1.0). Frontend JS diabstraksikan pada aktor.",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 240,
+              "y": -1219
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Staf\nOperasional \n(Browser)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "57dcd906-8e22-4ff2-8294-39742c10b090"
+                },
+                {
+                  "group": "right",
+                  "id": "9fa153ec-6c7f-44c6-8698-f6b459c92710"
+                },
+                {
+                  "group": "bottom",
+                  "id": "4db9679c-b732-4661-8813-8cdf069273be"
+                },
+                {
+                  "group": "left",
+                  "id": "12a658e4-b2f5-4199-af4d-977060a5df59"
+                }
+              ]
+            },
+            "id": "d5e47fce-2cf9-479b-b390-a932133f2623",
+            "zIndex": 1,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Staf\nOperasional \n(Browser)",
+              "description": "Mengelola katalog, stok, dan order sesuai penugasan. Autentikasi memakai password tanpa MFA (SEC-04).",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
+          },
+          {
+            "position": {
+              "x": 240,
+              "y": -1080
+            },
+            "size": {
+              "width": 112.5,
+              "height": 60
+            },
+            "attrs": {
+              "text": {
+                "text": "Administrator\n(Browser)"
+              },
+              "body": {
+                "stroke": "#333333",
+                "strokeWidth": 1.5,
+                "strokeDasharray": null
+              }
+            },
+            "visible": true,
+            "shape": "actor",
+            "ports": {
+              "groups": {
+                "top": {
+                  "position": "top",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "right": {
+                  "position": "right",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "bottom": {
+                  "position": "bottom",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                },
+                "left": {
+                  "position": "left",
+                  "attrs": {
+                    "circle": {
+                      "r": 4,
+                      "magnet": true,
+                      "stroke": "#5F95FF",
+                      "strokeWidth": 1,
+                      "fill": "#fff",
+                      "style": {
+                        "visibility": "hidden"
+                      }
+                    }
+                  }
+                }
+              },
+              "items": [
+                {
+                  "group": "top",
+                  "id": "57dcd906-8e22-4ff2-8294-39742c10b090"
+                },
+                {
+                  "group": "right",
+                  "id": "9fa153ec-6c7f-44c6-8698-f6b459c92710"
+                },
+                {
+                  "group": "bottom",
+                  "id": "4db9679c-b732-4661-8813-8cdf069273be"
+                },
+                {
+                  "group": "left",
+                  "id": "12a658e4-b2f5-4199-af4d-977060a5df59"
+                }
+              ]
+            },
+            "id": "8a9b7155-8192-4795-bac6-5d288f879a89",
+            "zIndex": 2,
+            "data": {
+              "type": "tm.Actor",
+              "name": "Administrator\n(Browser)",
+              "description": "Mengelola akun staf, laporan, konfigurasi, dan fungsi administratif. Memakai password + OTP/MFA (SEC-03).",
+              "isTrustBoundary": false,
+              "outOfScope": false,
+              "reasonOutOfScope": "",
+              "hasOpenThreats": false,
+              "providesAuthentication": false,
+              "threats": []
+            }
           }
         ]
       }
     ],
-    "diagramTop": 2,
+    "diagramTop": 3,
     "reviewer": "",
     "threatTop": 1000
   }
